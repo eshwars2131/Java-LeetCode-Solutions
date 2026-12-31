@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 27 | 21 | 5 | 1 |
+| 29 | 21 | 7 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 5 days | 8 |
+| 1 days | 5 days | 9 |
 
 | Date | Problems |
 | --- | ---: |
@@ -23,34 +23,37 @@ Contains topicwise list of solved problems.
 | 2026-11-07 | 2 |
 | 2026-11-14 | 1 |
 | 2026-11-15 | 19 |
+| 2026-12-31 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Math | 15 | 56% |
-| Array | 10 | 37% |
-| String | 7 | 26% |
-| Bit Manipulation | 4 | 15% |
-| Hash Table | 3 | 11% |
-| Simulation | 3 | 11% |
-| Two Pointers | 3 | 11% |
-| Divide and Conquer | 2 | 7% |
+| Math | 15 | 52% |
+| Array | 12 | 41% |
+| String | 7 | 24% |
+| Bit Manipulation | 4 | 14% |
+| Divide and Conquer | 3 | 10% |
+| Hash Table | 3 | 10% |
+| Simulation | 3 | 10% |
+| Two Pointers | 3 | 10% |
+| Dynamic Programming | 2 | 7% |
 | Number Theory | 2 | 7% |
-| Recursion | 2 | 7% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 10 |
+| [Array](Topics/array/) | 12 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 4 |
 | [Counting](Topics/counting/) | 1 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
+| [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 3 |
 | [Linked List](Topics/linked-list/) | 1 |
 | [Math](Topics/math/) | 15 |
