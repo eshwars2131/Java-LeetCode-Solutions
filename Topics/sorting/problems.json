@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-31T02:00:52.580Z",
+  "updatedAt": "2026-12-31T02:01:16.000Z",
   "problems": [
     {
       "frontendId": "88",
@@ -64,6 +64,26 @@
           "path": "0229-majority-element-ii/0229-majority-element-ii.py",
           "sha": "60e6aeccafb3b023be0f8bbc5737bc192d65ed5d",
           "lastSyncedAt": "2026-12-31T02:00:52.580Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "268",
+      "title": "Missing Number",
+      "slug": "missing-number",
+      "problemName": "0268-missing-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/missing-number/",
+      "folderPath": "0268-missing-number/",
+      "readmePath": "0268-missing-number/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0268-missing-number.py",
+          "path": "0268-missing-number/0268-missing-number.py",
+          "sha": "4d03d76758af0da9be1802e4fac9658561694511",
+          "lastSyncedAt": "2026-12-31T02:01:16.000Z"
         }
       ]
     }
