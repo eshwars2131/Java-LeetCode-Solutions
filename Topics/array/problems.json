@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-31T02:01:16.000Z",
+  "updatedAt": "2026-12-31T02:01:39.534Z",
   "problems": [
     {
       "frontendId": "1",
@@ -280,6 +280,26 @@
           "path": "0283-move-zeroes/0283-move-zeroes.py",
           "sha": "944ef4cbe48eb9965867935ee2b5a1931a4bed15",
           "lastSyncedAt": "2026-12-31T01:58:26.809Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "442",
+      "title": "Find All Duplicates in an Array",
+      "slug": "find-all-duplicates-in-an-array",
+      "problemName": "0442-find-all-duplicates-in-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-duplicates-in-an-array/",
+      "folderPath": "0442-find-all-duplicates-in-an-array/",
+      "readmePath": "0442-find-all-duplicates-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0442-find-all-duplicates-in-an-array.py",
+          "path": "0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.py",
+          "sha": "d31520c7359b7bb409da90e3138efd1f9e90650b",
+          "lastSyncedAt": "2026-12-31T02:01:39.534Z"
         }
       ]
     },
