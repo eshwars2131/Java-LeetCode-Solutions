@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 32 | 24 | 7 | 1 |
+| 33 | 25 | 7 | 1 |
 
 ## Activity
 
@@ -23,38 +23,38 @@ Contains topicwise list of solved problems.
 | 2026-11-07 | 2 |
 | 2026-11-14 | 1 |
 | 2026-11-15 | 19 |
-| 2026-12-31 | 5 |
+| 2026-12-31 | 6 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 15 | 47% |
-| Math | 15 | 47% |
-| String | 7 | 22% |
-| Two Pointers | 6 | 19% |
-| Bit Manipulation | 4 | 13% |
-| Divide and Conquer | 3 | 9% |
-| Hash Table | 3 | 9% |
+| Array | 16 | 48% |
+| Math | 15 | 45% |
+| String | 7 | 21% |
+| Two Pointers | 6 | 18% |
+| Bit Manipulation | 4 | 12% |
+| Divide and Conquer | 4 | 12% |
+| Hash Table | 4 | 12% |
 | Simulation | 3 | 9% |
+| Counting | 2 | 6% |
 | Dynamic Programming | 2 | 6% |
-| Number Theory | 2 | 6% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 15 |
+| [Array](Topics/array/) | 16 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 4 |
-| [Counting](Topics/counting/) | 1 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
+| [Counting](Topics/counting/) | 2 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 3 |
+| [Hash Table](Topics/hash-table/) | 4 |
 | [Linked List](Topics/linked-list/) | 1 |
 | [Math](Topics/math/) | 15 |
 | [Matrix](Topics/matrix/) | 1 |
@@ -63,7 +63,7 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 2 |
 | [Simulation](Topics/simulation/) | 3 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [Sorting](Topics/sorting/) | 1 |
+| [Sorting](Topics/sorting/) | 2 |
 | [String](Topics/string/) | 7 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 6 |
