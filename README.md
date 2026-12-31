@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 38 | 26 | 11 | 1 |
+| 39 | 26 | 12 | 1 |
 
 ## Activity
 
@@ -23,34 +23,34 @@ Contains topicwise list of solved problems.
 | 2026-11-07 | 2 |
 | 2026-11-14 | 1 |
 | 2026-11-15 | 19 |
-| 2026-12-31 | 11 |
+| 2026-12-31 | 12 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 21 | 55% |
-| Math | 17 | 45% |
+| Array | 22 | 56% |
+| Math | 17 | 44% |
 | Hash Table | 7 | 18% |
 | String | 7 | 18% |
 | Two Pointers | 7 | 18% |
 | Bit Manipulation | 5 | 13% |
 | Sorting | 5 | 13% |
-| Divide and Conquer | 4 | 11% |
+| Divide and Conquer | 4 | 10% |
 | Counting | 3 | 8% |
-| Simulation | 3 | 8% |
+| Dynamic Programming | 3 | 8% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 21 |
+| [Array](Topics/array/) | 22 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 5 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Counting](Topics/counting/) | 3 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 2 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 3 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
