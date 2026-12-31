@@ -101,6 +101,7 @@ Contains topicwise list of solved problems.
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/eshwars2131/Java-LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/eshwars2131/Java-LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/eshwars2131/Java-LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/eshwars2131/Java-LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -139,6 +140,7 @@ Contains topicwise list of solved problems.
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/eshwars2131/Java-LeetCode-Solutions/tree/master/0001-two-sum) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/eshwars2131/Java-LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/eshwars2131/Java-LeetCode-Solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Dynamic Programming
