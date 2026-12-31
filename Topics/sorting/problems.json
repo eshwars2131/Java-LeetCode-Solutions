@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-31T02:00:38.209Z",
+  "updatedAt": "2026-12-31T02:00:52.580Z",
   "problems": [
     {
       "frontendId": "88",
@@ -44,6 +44,26 @@
           "path": "0169-majority-element/0169-majority-element.py",
           "sha": "a5b25d8f4d51ead3c64ab54e1991bb2370f4b490",
           "lastSyncedAt": "2026-12-31T02:00:38.209Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "229",
+      "title": "Majority Element II",
+      "slug": "majority-element-ii",
+      "problemName": "0229-majority-element-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element-ii/",
+      "folderPath": "0229-majority-element-ii/",
+      "readmePath": "0229-majority-element-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0229-majority-element-ii.py",
+          "path": "0229-majority-element-ii/0229-majority-element-ii.py",
+          "sha": "60e6aeccafb3b023be0f8bbc5737bc192d65ed5d",
+          "lastSyncedAt": "2026-12-31T02:00:52.580Z"
         }
       ]
     }
