@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-31T01:58:01.662Z",
+  "updatedAt": "2026-12-31T01:58:26.809Z",
   "problems": [
     {
       "frontendId": "1",
@@ -144,6 +144,14 @@
           "path": "0283-move-zeroes/0283-move-zeroes.java",
           "sha": "78e6a063d17de7df589a28d2845a596035584d30",
           "lastSyncedAt": "2026-11-17T14:49:10.801Z"
+        },
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0283-move-zeroes.py",
+          "path": "0283-move-zeroes/0283-move-zeroes.py",
+          "sha": "944ef4cbe48eb9965867935ee2b5a1931a4bed15",
+          "lastSyncedAt": "2026-12-31T01:58:26.809Z"
         }
       ]
     },
