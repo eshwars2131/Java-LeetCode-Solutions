@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 33 | 25 | 7 | 1 |
+| 34 | 25 | 8 | 1 |
 
 ## Activity
 
@@ -23,38 +23,38 @@ Contains topicwise list of solved problems.
 | 2026-11-07 | 2 |
 | 2026-11-14 | 1 |
 | 2026-11-15 | 19 |
-| 2026-12-31 | 6 |
+| 2026-12-31 | 7 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 16 | 48% |
-| Math | 15 | 45% |
+| Array | 17 | 50% |
+| Math | 15 | 44% |
 | String | 7 | 21% |
 | Two Pointers | 6 | 18% |
+| Hash Table | 5 | 15% |
 | Bit Manipulation | 4 | 12% |
 | Divide and Conquer | 4 | 12% |
-| Hash Table | 4 | 12% |
+| Counting | 3 | 9% |
 | Simulation | 3 | 9% |
-| Counting | 2 | 6% |
-| Dynamic Programming | 2 | 6% |
+| Sorting | 3 | 9% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 16 |
+| [Array](Topics/array/) | 17 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 4 |
-| [Counting](Topics/counting/) | 2 |
+| [Counting](Topics/counting/) | 3 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 4 |
+| [Hash Table](Topics/hash-table/) | 5 |
 | [Linked List](Topics/linked-list/) | 1 |
 | [Math](Topics/math/) | 15 |
 | [Matrix](Topics/matrix/) | 1 |
@@ -63,7 +63,7 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 2 |
 | [Simulation](Topics/simulation/) | 3 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [Sorting](Topics/sorting/) | 2 |
+| [Sorting](Topics/sorting/) | 3 |
 | [String](Topics/string/) | 7 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 6 |
