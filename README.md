@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 29 | 21 | 7 | 1 |
+| 30 | 22 | 7 | 1 |
 
 ## Activity
 
@@ -23,20 +23,20 @@ Contains topicwise list of solved problems.
 | 2026-11-07 | 2 |
 | 2026-11-14 | 1 |
 | 2026-11-15 | 19 |
-| 2026-12-31 | 2 |
+| 2026-12-31 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Math | 15 | 52% |
-| Array | 12 | 41% |
-| String | 7 | 24% |
-| Bit Manipulation | 4 | 14% |
+| Math | 15 | 50% |
+| Array | 13 | 43% |
+| String | 7 | 23% |
+| Bit Manipulation | 4 | 13% |
+| Two Pointers | 4 | 13% |
 | Divide and Conquer | 3 | 10% |
 | Hash Table | 3 | 10% |
 | Simulation | 3 | 10% |
-| Two Pointers | 3 | 10% |
 | Dynamic Programming | 2 | 7% |
 | Number Theory | 2 | 7% |
 
@@ -44,7 +44,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 12 |
+| [Array](Topics/array/) | 13 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 4 |
 | [Counting](Topics/counting/) | 1 |
@@ -65,7 +65,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [String](Topics/string/) | 7 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 3 |
+| [Two Pointers](Topics/two-pointers/) | 4 |
 <!---LeetHub Summary End-->
 
 <!---LeetCode Topics Start-->
