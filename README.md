@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 34 | 25 | 8 | 1 |
+| 35 | 26 | 8 | 1 |
 
 ## Activity
 
@@ -23,30 +23,31 @@ Contains topicwise list of solved problems.
 | 2026-11-07 | 2 |
 | 2026-11-14 | 1 |
 | 2026-11-15 | 19 |
-| 2026-12-31 | 7 |
+| 2026-12-31 | 8 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 17 | 50% |
-| Math | 15 | 44% |
-| String | 7 | 21% |
-| Two Pointers | 6 | 18% |
-| Hash Table | 5 | 15% |
-| Bit Manipulation | 4 | 12% |
-| Divide and Conquer | 4 | 12% |
+| Array | 18 | 51% |
+| Math | 16 | 46% |
+| String | 7 | 20% |
+| Hash Table | 6 | 17% |
+| Two Pointers | 6 | 17% |
+| Bit Manipulation | 5 | 14% |
+| Divide and Conquer | 4 | 11% |
+| Sorting | 4 | 11% |
 | Counting | 3 | 9% |
 | Simulation | 3 | 9% |
-| Sorting | 3 | 9% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 17 |
-| [Binary Search](Topics/binary-search/) | 1 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 4 |
+| [Array](Topics/array/) | 18 |
+| [Binary Search](Topics/binary-search/) | 2 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 5 |
+| [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Counting](Topics/counting/) | 3 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
@@ -54,16 +55,16 @@ Contains topicwise list of solved problems.
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 5 |
+| [Hash Table](Topics/hash-table/) | 6 |
 | [Linked List](Topics/linked-list/) | 1 |
-| [Math](Topics/math/) | 15 |
+| [Math](Topics/math/) | 16 |
 | [Matrix](Topics/matrix/) | 1 |
 | [Number Theory](Topics/number-theory/) | 2 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Recursion](Topics/recursion/) | 2 |
 | [Simulation](Topics/simulation/) | 3 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [Sorting](Topics/sorting/) | 3 |
+| [Sorting](Topics/sorting/) | 4 |
 | [String](Topics/string/) | 7 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 6 |
