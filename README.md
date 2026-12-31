@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 35 | 26 | 8 | 1 |
+| 36 | 26 | 9 | 1 |
 
 ## Activity
 
@@ -23,28 +23,28 @@ Contains topicwise list of solved problems.
 | 2026-11-07 | 2 |
 | 2026-11-14 | 1 |
 | 2026-11-15 | 19 |
-| 2026-12-31 | 8 |
+| 2026-12-31 | 9 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 18 | 51% |
-| Math | 16 | 46% |
-| String | 7 | 20% |
-| Hash Table | 6 | 17% |
+| Array | 19 | 53% |
+| Math | 16 | 44% |
+| Hash Table | 7 | 19% |
+| String | 7 | 19% |
 | Two Pointers | 6 | 17% |
 | Bit Manipulation | 5 | 14% |
+| Sorting | 5 | 14% |
 | Divide and Conquer | 4 | 11% |
-| Sorting | 4 | 11% |
-| Counting | 3 | 9% |
-| Simulation | 3 | 9% |
+| Counting | 3 | 8% |
+| Simulation | 3 | 8% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 18 |
+| [Array](Topics/array/) | 19 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 5 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -55,7 +55,7 @@ Contains topicwise list of solved problems.
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 6 |
+| [Hash Table](Topics/hash-table/) | 7 |
 | [Linked List](Topics/linked-list/) | 1 |
 | [Math](Topics/math/) | 16 |
 | [Matrix](Topics/matrix/) | 1 |
@@ -64,7 +64,7 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 2 |
 | [Simulation](Topics/simulation/) | 3 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [Sorting](Topics/sorting/) | 4 |
+| [Sorting](Topics/sorting/) | 5 |
 | [String](Topics/string/) | 7 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 6 |
